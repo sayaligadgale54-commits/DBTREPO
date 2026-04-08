@@ -1,0 +1,8 @@
+sources:
+  - name: source1
+    database: hdfc_db
+    schema: bronze
+    tables:
+      - name: orders
+      - name: customers
+      - name: payment
